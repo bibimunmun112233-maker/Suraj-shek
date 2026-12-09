@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Kuheli ❤️</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Dancing+Script:wght@700&display=swap');
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #ff5e7e 0%, #ff99ac 50%, #fbc2eb 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    overflow: hidden;
+    position: relative;
+  }
+
+  .card {
+    background: rgba(255, 255, 255, 0.22);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    padding: 30px 25px;
+    border-radius: 25px;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    max-width: 450px;
+    width: 92%;
+    z-index: 10;
+    box-shadow: 0 15px 35px rgba(214, 51, 132, 0.25);
+    animation: fadeIn 0.6s ease;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  h1 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 2.6em;
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.2);
+  }
+
+  p {
+    font-size: 1.05em;
+    margin-bottom: 18px;
+    line-height: 1.5;
+  }
+
+  input[type="password"] {
+    padding: 12px 20px;
+    font-size: 1.1em;
+    border: none;
+    border-radius: 30px;
+    outline: none;
+    text-align: center;
+    width: 80%;
+    margin-bottom: 15px;
+    color: #d63384;
+    font-weight: bold;
+    letter-spacing: 2px;
+  }
+
+  .btn {
+    padding: 12px 28px;
+    font-size: 1.05em;
+    font-weight: 600;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin: 8px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+  }
+
+  .btn-primary {
+    background-color: #ffffff;
+    color: #ff477e;
+  }
+  .btn-primary:hover {
+    transform: scale(1.05);
+  }
+
+  .btn-yes {
+    background-color: #2ec4b6;
+    color: white;
+  }
+
+  .btn-no {
+    background-color: #e63946;
+    color: white;
+  }
+
+  .error {
+    color: #fff3b0;
+    font-size: 0.9em;
+    margin-top: 8px;
+    display: none;
+    font-weight: 600;
+  }
+
+  /* Balloons Section */
+  .balloon-area {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 20px 0;
+  }
+
+  .balloon {
+    width: 65px;
+    height: 80px;
+    border-radius: 50% 50% 50% 50% / 40% 40% 60% 60%;
+    position: relative;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 1.2em;
+    box-shadow: inset -5px -5px 10px rgba(0,0,0,0.15);
+    animation: floatBalloon 2.5s ease-in-out infinite alternate;
+    transition: transform 0.2s;
+  }
+
+  .balloon::after {
+    content: "";
+    position: absolute;
+    bottom: -18px;
+    left: 50%;
+    width: 2px;
+    height: 18px;
+    background: rgba(255,255,255,0.8);
+  }
+
+  .balloon:active {
+    transform: scale(1.2);
+  }
+
+  @keyframes floatBalloon {
+    from { transform: translateY(0px); }
+    to { transform: translateY(-10px); }
+  }
+
+  .pop-messages {
+    min-height: 110px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-top: 10px;
+  }
+
+  .msg-line {
+    background: rgba(255, 255, 255, 0.25);
+    padding: 6px 14px;
+    border-radius: 15px;
+    font-size: 0.98em;
+    font-weight: 600;
+    animation: popIn 0.4s ease;
+  }
+
+  @keyframes popIn {
+    0% { transform: scale(0.5); opacity: 0; }
+    100% { transform: scale(1); opacity: 1; }
+  }
+
+  /* Birthday Cake & Candles */
+  .cake-wrapper {
+    position: relative;
+    margin: 35px auto 20px;
+    width: 220px;
+    height: 140px;
+  }
+
+  .cake-top {
+    width: 180px;
+    height: 45px;
+    background: #fff0f3;
+    border-radius: 15px 15px 0 0;
+    margin: 0 auto;
+    position: relative;
+    border-bottom: 6px solid #ff4d6d;
+  }
+
+  .cake-bottom {
+    width: 210px;
+    height: 65px;
+    background: #ff758f;
+    border-radius: 12px 12px 18px 18px;
+    margin: 0 auto;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Dancing Script', cursive;
+    font-size: 1.5em;
+    color: #fff;
+  }
+
+  .candles {
+    display: flex;
+    justify-content: space-around;
+    width: 150px;
+    margin: 0 auto;
+    position: relative;
+    top: 5px;
+    z-index: 5;
+  }
+
+  .candle {
+    width: 10px;
+    height: 32px;
+    background: repeating-linear-gradient(45deg, #fff, #fff 4px, #ffbe0b 4px, #ffbe0b 8px);
+    border-radius: 3px;
+    position: relative;
+  }
+
+  .flame {
+    width: 18px;
+    height: 26px;
+    background: radial-gradient(circle, #fff 10%, #ffbe0b 50%, #fb5607 90%);
+    border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+    position: absolute;
+    top: -28px;
+    left: -4px;
+    cursor: pointer;
+    box-shadow: 0 0 15px #ffbe0b, 0 0 25px #fb5607;
+    animation: flicker 0.2s infinite alternate;
+    transition: opacity 0.4s ease, transform 0.4s ease;
+  }
+
+  .flame.blown-out {
+    opacity: 0;
+    transform: scale(0.1) translateY(-10px);
+    pointer-events: none;
+    animation: none;
+  }
+
+  @keyframes flicker {
+    from { transform: scale(1) rotate(-3deg); }
+    to { transform: scale(1.1) rotate(3deg); }
+  }
+
+  .btn-group {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 15px;
+  }
+
+  /* Floating Hearts */
+  .heart {
+    position: absolute;
+    font-size: 22px;
+    animation: floatUp 4.5s linear infinite;
+    opacity: 0.8;
+    z-index: 1;
+    pointer-events: none;
+  }
+
+  @keyframes floatUp {
+    0% { transform: translateY(100vh) scale(0.8); opacity: 0; }
+    50% { opacity: 0.9; }
+    100% { transform: translateY(-10vh) scale(1.3); opacity: 0; }
+  }
+</style>
+</head>
+<body>
+
+  <!-- Step 1: Password -->
+  <div class="card" id="step1">
+    <h1>Special Surprise ❤️</h1>
+    <p>Enter your secret password, Jaan</p>
+    <input type="password" id="passInput" placeholder="•••••••••">
+    <br>
+    <button class="btn btn-primary" onclick="checkPassword()">Unlock</button>
+    <div class="error" id="errorMsg">Wrong password! Try again 💔</div>
+  </div>
+
+  <!-- Step 2: Happy Birthday Jaan -->
+  <div class="card" id="step2" style="display: none;">
+    <h1>Happy birthday jaan 🥳</h1>
+    <p>Ajker din-ta sudhu tomar jonno ✨</p>
+    <button class="btn btn-primary" onclick="goToStep(2, 3)">Next ➔</button>
+  </div>
+
+  <!-- Step 3: 5 Balloons -->
+  <div class="card" id="step3" style="display: none;">
+    <h1>Pop the Balloons 🎈</h1>
+    <p>Prottek-ta balloon-e click kore fatao!</p>
+    <div class="balloon-area">
+      <div class="balloon" style="background:#ff4d6d;" onclick="popBalloon(this, 1)">1</div>
+      <div class="balloon" style="background:#ffbe0b;" onclick="popBalloon(this, 2)">2</div>
+      <div class="balloon" style="background:#06d6a0;" onclick="popBalloon(this, 3)">3</div>
+      <div class="balloon" style="background:#118ab2;" onclick="popBalloon(this, 4)">4</div>
+      <div class="balloon" style="background:#9b5de5;" onclick="popBalloon(this, 5)">5</div>
+    </div>
+    <div class="pop-messages" id="popMessages"></div>
+    <button class="btn btn-primary" id="balloonNextBtn" style="display: none;" onclick="goToStep(3, 4)">Next ➔</button>
+  </div>
+
+  <!-- Step 4: Birthday Cake & Tap Flames -->
+  <div class="card" id="step4" style="display: none;">
+    <h1>Make a Wish 🎂</h1>
+    <div class="cake-wrapper">
+      <div class="candles">
+        <div class="candle"><div class="flame" id="f1" onclick="extinguishFlame(1)"></div></div>
+        <div class="candle"><div class="flame" id="f2" onclick="extinguishFlame(2)"></div></div>
+        <div class="candle"><div class="flame" id="f3" onclick="extinguishFlame(3)"></div></div>
+        <div class="candle"><div class="flame" id="f4" onclick="extinguishFlame(4)"></div></div>
+        <div class="candle"><div class="flame" id="f5" onclick="extinguishFlame(5)"></div></div>
+      </div>
+      <div class="cake-top"></div>
+      <div class="cake-bottom">Kuheli ❤️</div>
+    </div>
+    <p id="blowInstruction" style="font-weight: 600; color: #fff3b0;">
+      jaan agun gulo te tapp koro nive jabe
+    </p>
+    <button class="btn btn-primary" id="cakeNextBtn" style="display: none;" onclick="goToStep(4, 5)">Next ➔</button>
+  </div>
+
+  <!-- Step 5: Birthday Gift Note -->
+  <div class="card" id="step5" style="display: none;">
+    <h1>Surprise Gift 🎁</h1>
+    <p style="font-size: 1.3em; font-weight: 600;">Tomar birthday gift ami pore debo ok</p>
+    <button class="btn btn-primary" onclick="goToStep(5, 6)">Next ➔</button>
+  </div>
+
+  <!-- Step 6: Will you marry me? -->
+  <div class="card" id="step6" style="display: none;">
+    <h1>Will you marry me? 💍</h1>
+    <div class="btn-group">
+      <button class="btn btn-yes" id="yesBtn" onclick="handleYes()">Yes</button>
+      <button class="btn btn-no" id="noBtn" onclick="handleNo()">No</button>
+    </div>
+  </div>
+
+  <!-- Step 7: End Screen -->
+  <div class="card" id="step7" style="display: none;">
+    <h1>I Love You Forever, Kuheli ❤️💍</h1>
+    <p>Happy Birthday once again, Amar Sona Bou! 🥰🥂</p>
+    <button class="btn btn-primary" onclick="endProgram()">End</button>
+  </div>
+
+  <!-- Final Closed Message -->
+  <div class="card" id="step8" style="display: none;">
+    <h1>Thank You Jaan 💖</h1>
+    <p>Program Ses! Always stay happy & keep smiling 🥰</p>
+  </div>
+
+<script>
+  // Step 1: Password Check
+  function checkPassword() {
+    const pass = document.getElementById('passInput').value;
+    if (pass === '112185129') {
+      goToStep(1, 2);
+      startHearts();
+    } else {
+      document.getElementById('errorMsg').style.display = 'block';
+    }
+  }
+
+  function goToStep(current, next) {
+    document.getElementById('step' + current).style.display = 'none';
+    document.getElementById('step' + next).style.display = 'block';
+  }
+
+  // Step 3: Balloon Popping Logic
+  let poppedCount = 0;
+  const balloonTexts = {
+    1: "1. I love you ❤️",
+    2: "2. Amar sona bou 🥰",
+    3: "3. happy birthday day 🎂",
+    4: "4. emon vabe sara jibon valo thako ✨",
+    5: "5. amake chere jeo na 💕"
+  };
+
+  function popBalloon(el, num) {
+    if (el.style.visibility === 'hidden') return;
+    el.style.visibility = 'hidden';
+    poppedCount++;
+
+    const msgBox = document.getElementById('popMessages');
+    const line = document.createElement('div');
+    line.className = 'msg-line';
+    line.innerText = balloonTexts[num];
+    msgBox.appendChild(line);
+
+    if (poppedCount === 5) {
+      document.getElementById('balloonNextBtn').style.display = 'inline-block';
+    }
+  }
+
+  // Step 4: Tap Individual Flames to Blow Them Out
+  let extinguishedCount = 0;
+  const totalFlames = 5;
+
+  function extinguishFlame(num) {
+    const flame = document.getElementById('f' + num);
+    if (flame.classList.contains('blown-out')) return;
+
+    flame.classList.add('blown-out');
+    extinguishedCount++;
+
+    if (extinguishedCount === totalFlames) {
+      document.getElementById('blowInstruction').innerText = "Yay! Sob agun nive geche! Happy Birthday Jaan 🎉🥳";
+      document.getElementById('cakeNextBtn').style.display = 'inline-block';
+    }
+  }
+
+  // Step 6: Yes/No Button Logic
+  let yesSize = 1.05;
+  let noSize = 1.05;
+  let noPadding = 12;
+
+  function handleNo() {
+    yesSize += 0.35;
+    noSize = Math.max(0.4, noSize - 0.15);
+    noPadding = Math.max(3, noPadding - 2);
+
+    const yesBtn = document.getElementById('yesBtn');
+    const noBtn = document.getElementById('noBtn');
+
+    yesBtn.style.fontSize = yesSize + 'em';
+    yesBtn.style.padding = (yesSize * 12) + 'px ' + (yesSize * 25) + 'px';
+
+    noBtn.style.fontSize = noSize + 'em';
+    noBtn.style.padding = noPadding + 'px ' + (noPadding * 2) + 'px';
+  }
+
+  function handleYes() {
+    goToStep(6, 7);
+  }
+
+  // Step 7 -> 8: End Program
+  function endProgram() {
+    goToStep(7, 8);
+  }
+
+  // Floating Hearts Background
+  function startHearts() {
+    const emojis = ['❤️', '💖', '🥳', '🎂', '💕', '🌹'];
+    setInterval(() => {
+      const heart = document.createElement('div');
+      heart.className = 'heart';
+      heart.innerText = emojis[Math.floor(Math.random() * emojis.length)];
+      heart.style.left = Math.random() * 92 + '%';
+      document.body.appendChild(heart);
+      setTimeout(() => { heart.remove(); }, 4500);
+    }, 450);
+  }
+</script>
+</body>
+</html>
